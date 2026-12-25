@@ -1,0 +1,32 @@
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Private keys, certificates & credentials
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials.json
+secrets.*
+
+# Logs & runtime files
+*.log
+logs/
+*.pid
+
+# Backups & archives
+*.bak
+*.backup
+*.tar.gz
+*.zip
+
+# Local editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
